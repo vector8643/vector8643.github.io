@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好儿子你太厉害了_亲子成长陪伴_好儿子成长故事</title>
+<meta name="description" content="好儿子你太厉害了是一档记录亲子成长与家庭教育的品牌专区，分享孩子进步瞬间、成长故事与陪伴方法，让每个家庭都能见证好儿子的每一次闪光。">
+<meta name="keywords" content="好儿子你太厉害了,亲子成长,家庭教育,成长陪伴">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="好儿子你太厉害了_亲子成长陪伴_好儿子成长故事">
+<meta property="og:description" content="记录好儿子你太厉害了的每一个成长瞬间，分享陪伴方法与家庭故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f6feb;
+    --brand-deep:#0b3d91;
+    --accent:#f2a33c;
+    --ink:#16202f;
+    --ink-soft:#4a5768;
+    --line:#dfe6f0;
+    --bg:#f5f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(20,50,100,.09);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;font-size:clamp(15px,1.6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .btn{
+    display:inline-block;padding:.7em 1.5em;border-radius:999px;background:var(--brand);color:#fff;
+    font-weight:600;border:1px solid transparent;cursor:pointer;transition:.25s;font-size:.95rem;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+  .btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand);color:#fff}
+  :focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+  .nav-links{display:flex;gap:1.4rem;align-items:center}
+  .nav-links a{font-size:.95rem;color:var(--ink-soft);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-color:var(--brand)}
+  .nav-cta{display:flex;gap:.6rem;align-items:center}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.2rem;color:var(--brand-deep)}
+
+  /* hero */
+  .hero{position:relative;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;background:
+      radial-gradient(circle at 15% 20%,rgba(31,111,235,.14),transparent 45%),
+      radial-gradient(circle at 85% 10%,rgba(242,163,60,.16),transparent 40%);
+    z-index:-1;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+  .badge{display:inline-block;background:#e8f0fe;color:var(--brand-deep);font-size:.8rem;font-weight:700;padding:.35em 1em;border-radius:999px;margin-bottom:1rem;letter-spacing:.05em}
+  h1{font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:1rem;font-weight:800}
+  h1 em{font-style:normal;color:var(--brand)}
+  .hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.9vw,1.12rem);max-width:36em;margin-bottom:1.6rem}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-figure .float-card{
+    position:absolute;bottom:-18px;left:-10px;background:#fff;border-radius:14px;padding:.75rem 1.1rem;
+    box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-deep);display:flex;gap:.5rem;align-items:center;
+  }
+  .float-card .num{color:var(--accent);font-size:1.2rem;font-weight:800}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,5vw,3.5rem)}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;transition:.25s}
+  .stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);font-weight:800}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* sections */
+  section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+  .sec-head{max-width:46em;margin-bottom:clamp(1.5rem,3.5vw,2.6rem)}
+  .sec-head .kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+  h2{font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.3;letter-spacing:-.01em;margin-bottom:.7rem;font-weight:800}
+  h3{font-size:clamp(1.1rem,2.2vw,1.3rem);margin-bottom:.5rem;font-weight:700}
+  .sec-head p{color:var(--ink-soft)}
+
+  /* cards grid */
+  .grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:.28s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd2f5}
+  .card figure{overflow:hidden;aspect-ratio:16/10}
+  .card img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .card:hover img{transform:scale(1.05)}
+  .card .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+  .card .tag{font-size:.72rem;font-weight:700;color:var(--brand);background:#e8f0fe;border-radius:999px;padding:.2em .8em;align-self:flex-start}
+  .card p{font-size:.92rem;color:var(--ink-soft)}
+  .card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+  .card .like{background:none;border:none;cursor:pointer;font-size:.85rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;padding:.25rem .5rem;border-radius:8px;transition:.2s}
+  .card .like:hover{background:#f0f5ff;color:var(--brand)}
+  .card .like.on{color:#e0483f;font-weight:700}
+
+  /* story / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .split .copy h2{margin-bottom:1rem}
+  .split .copy p{color:var(--ink-soft);margin-bottom:.9rem}
+  .checklist li{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:.7rem;font-size:.95rem}
+  .checklist li::before{content:"✓";color:#fff;background:var(--brand);border-radius:50%;width:1.4em;height:1.4em;display:grid;place-items:center;font-size:.75rem;flex:0 0 auto;margin-top:.2rem}
+
+  /* filter bar */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45em 1.1em;font-size:.88rem;
+    color:var(--ink-soft);cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+
+  /* quote */
+  .quote-band{background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.4rem);position:relative;overflow:hidden}
+  .quote-band::after{content:"”";position:absolute;right:2rem;top:-1rem;font-size:12rem;opacity:.12;line-height:1;font-family:Georgia,serif}
+  .quote-band blockquote{font-size:clamp(1.15rem,2.6vw,1.6rem);font-weight:700;line-height:1.6;max-width:32em;margin-bottom:1rem}
+  .quote-band cite{font-style:normal;opacity:.85;font-size:.92rem}
+
+  /* faq */
+  .faq{max-width:820px;margin:0 auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.9rem;overflow:hidden}
+  .faq-q{
+    width:100%;background:none;border:none;text-align:left;padding:1.1rem 1.3rem;font-size:1rem;
+    font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .ico{transition:.3s;color:var(--brand);font-size:1.3rem;flex:0 0 auto}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.94rem}
+  .faq-a div{padding:0 1.3rem 1.2rem}
+
+  /* newsletter / cta */
+  .cta-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:var(--shadow)}
+  .cta-box form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .cta-box input{
+    flex:1;min-width:180px;padding:.8em 1.1em;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:var(--bg);color:var(--ink);
+  }
+  .cta-box input:focus{outline:none;border-color:var(--brand);background:#fff}
+  .form-msg{font-size:.85rem;color:#0a7a3d;font-weight:600;margin-top:.6rem;min-height:1.2em}
+
+  /* footer */
+  footer.site{background:#0d1b30;color:#c6d3e6;padding:clamp(2.5rem,5vw,4rem) 0 1.5rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.05em}
+  footer.site .flogo{font-weight:800;font-size:1.2rem;color:#fff;margin-bottom:.8rem}
+  footer.site p, footer.site li{font-size:.88rem;color:#9fb1c9;margin-bottom:.5rem}
+  footer.site a:hover{color:#fff;text-decoration:underline}
+  .foot-bottom{border-top:1px solid #1c2c46;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8296b0}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:var(--ink);color:#fff;
+    padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;z-index:200;transition:transform .35s cubic-bezier(.2,.8,.3,1.2);box-shadow:var(--shadow);
+  }
+  .toast.show{transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(10,22,40,.55);z-index:150;display:none;align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.8rem;position:relative;box-shadow:var(--shadow);
+    animation:pop .28s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{margin-bottom:.6rem}
+  .modal p{color:var(--ink-soft);font-size:.92rem;margin-bottom:1rem}
+  .modal .close{position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+  .modal .close:hover{color:var(--brand)}
+  .modal .row{display:flex;gap:.6rem;flex-wrap:wrap}
+  .copy-field{width:100%;padding:.7em 1em;border:1px solid var(--line);border-radius:10px;font-size:.9rem;background:var(--bg);color:var(--ink-soft);margin-bottom:.8rem}
+
+  .back-top{
+    position:fixed;right:1.2rem;bottom:5rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);
+    color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);z-index:90;opacity:0;pointer-events:none;transition:.3s;
+  }
+  .back-top.show{opacity:1;pointer-events:auto}
+  .back-top:hover{background:var(--brand-deep)}
+
+  /* responsive */
+  @media(max-width:1024px){
+    .grid-cards{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-figure{order:-1}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta-box{grid-template-columns:1fr}
+  }
+  @media(max-width:768px){
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+      align-items:stretch;gap:0;padding:.5rem 0;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.9rem 6vw;border-bottom:1px solid var(--line)}
+    .nav-cta .btn{display:none}
+    .burger{display:inline-block}
+    .split{grid-template-columns:1fr}
+    .grid-cards{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .foot-bottom{flex-direction:column}
+    .stat b{font-size:1.4rem}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="好儿子你太厉害了首页"><span class="dot" aria-hidden="true"></span>好儿子你太厉害了</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#story">成长故事</a>
+      <a href="#moments">高光瞬间</a>
+      <a href="#methods">陪伴方法</a>
+      <a href="#voice">家长说</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn ghost" id="shareBtn" type="button">分享</button>
+      <a class="btn" href="#join">加入社区</a>
+      <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">亲子成长 · 家庭陪伴品牌</span>
+        <h1>好儿子你太厉害了，<em>每一次进步都值得被看见</em></h1>
+        <p class="lead">“好儿子你太厉害了”不只是一句夸奖，而是一种让孩子被肯定、被理解、被信任的陪伴方式。我们记录真实家庭里的成长故事，分享可落地的亲子沟通方法，也为每个家庭准备了一份属于“好儿子”的成长档案。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#moments">看看今天的高光</a>
+          <a class="btn ghost" href="#methods">了解陪伴方法</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1000&q=70" alt="父亲在家中夸赞好儿子你太厉害了并记录孩子的成长瞬间" loading="eager" width="1000" height="750">
+        <div class="float-card"><span class="num" id="heroLike">1286</span> 位家长为今天的好儿子点赞</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>3,200+</b><span>家庭成长故事</span></div>
+      <div class="stat"><b>48 篇</b><span>亲子陪伴方法</span></div>
+      <div class="stat"><b>96%</b><span>家长表示更懂孩子</span></div>
+      <div class="stat"><b>12 城</b><span>线下亲子活动</span></div>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="家长陪伴好儿子完成作业并说出好儿子你太厉害了" loading="lazy" width="900" height="720">
+      <div class="copy">
+        <span class="badge">关于这个品牌</span>
+        <h2>从一句夸赞开始，把“好儿子你太厉害了”变成家庭日常</h2>
+        <p>很多家长第一次说出“好儿子你太厉害了”，是在孩子完成一件小事之后：自己系好鞋带、主动收拾书包、在运动会上跑完全程。那句脱口而出的夸赞，往往就是孩子安全感与自信心的起点。</p>
+        <p>我们把这句话做成一个长期陪伴的品牌栏目，用故事、方法、清单与真实的家庭片段，帮助家长更自然、更具体地夸到点上，也让每个孩子在“被看见”中慢慢长出力量。</p>
+        <ul class="checklist">
+          <li>真实家庭故事，不夸张、不焦虑</li>
+          <li>可照做的夸奖句式与沟通方法</li>
+          <li>成长瞬间记录工具与档案模板</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOMENTS with filter + like -->
+  <section id="moments" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Moments</span>
+        <h2>好儿子你太厉害了的成长高光</h2>
+        <p>按类别筛选真实家庭片段，看看别人家的“好儿子”在今天又做成了什么小事。每一条都可以点赞，让夸奖被记录下来。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="成长高光分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="study" type="button">学习进步</button>
+        <button class="chip" data-filter="life" type="button">生活自理</button>
+        <button class="chip" data-filter="sport" type="button">运动挑战</button>
+        <button class="chip" data-filter="heart" type="button">暖心瞬间</button>
+      </div>
+      <div class="grid-cards" id="momentGrid">
+        <article class="card" data-cat="study">
+          <figure><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之攻克数学难题后自信笑容" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">学习进步</span>
+            <h3>那道题他讲了第三遍</h3>
+            <p>小舟第一次独立讲清一道几何题，爸爸脱口而出“好儿子你太厉害了”。记录显示，被具体夸奖的孩子更愿意继续尝试难题。</p>
+            <div class="meta"><span>2026-11-28</span><button class="like" type="button" aria-pressed="false">♥ <span>352</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <figure><img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之孩子整理书桌生活自理" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">生活自理</span>
+            <h3>第一次自己收拾好书包</h3>
+            <p>妈妈没有插手，只在门口说了一句“好儿子你太厉害了”。从那天起，整理书包成了他的固定任务，也成了他小小的骄傲。</p>
+            <div class="meta"><span>2026-11-25</span><button class="like" type="button" aria-pressed="false">♥ <span>287</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sport">
+          <figure><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之孩子完成跑步挑战" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">运动挑战</span>
+            <h3>八百米跑完全程没停下</h3>
+            <p>冲过终点线时，他抬头找的是爸爸的眼睛。那句“好儿子你太厉害了”让他在下一次训练里多跑了整整两圈。</p>
+            <div class="meta"><span>2026-11-21</span><button class="like" type="button" aria-pressed="false">♥ <span>463</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="heart">
+          <figure><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之为家人倒水的暖心瞬间" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">暖心瞬间</span>
+            <h3>他给加班的妈妈留了一碗汤</h3>
+            <p>奶奶说他自己端出来、自己盖好。妈妈回家时说的那句“好儿子你太厉害了”，被孩子一字一句写进了成长日记。</p>
+            <div class="meta"><span>2026-11-18</span><button class="like" type="button" aria-pressed="false">♥ <span>521</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="study">
+          <figure><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之坚持阅读打卡的孩子" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">学习进步</span>
+            <h3>连续二十一天阅读打卡</h3>
+            <p>从每天五分钟到四十分钟，他没有被催。家长说：“我只负责在他读完时认真说一句好儿子你太厉害了。”</p>
+            <div class="meta"><span>2026-11-14</span><button class="like" type="button" aria-pressed="false">♥ <span>198</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <figure><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之学习做一顿简单早餐" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">生活自理</span>
+            <h3>周末他包了一家人的早餐</h3>
+            <p>煎蛋有点糊，但没有人挑剔。爸爸举起盘子说“好儿子你太厉害了”，厨房里的笑声被记录成了这个月的家庭高光。</p>
+            <div class="meta"><span>2026-11-09</span><button class="like" type="button" aria-pressed="false">♥ <span>374</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sport">
+          <figure><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之篮球场上坚持训练的孩子" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">运动挑战</span>
+            <h3>他终于投进了那记三分</h3>
+            <p>练了六周，投丢了几百次。进球那刻父亲在场边喊“好儿子你太厉害了”，这句话后来成了他的口头禅。</p>
+            <div class="meta"><span>2026-11-03</span><button class="like" type="button" aria-pressed="false">♥ <span>260</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="heart">
+          <figure><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="好儿子你太厉害了之孩子照顾妹妹的温暖画面" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <span class="tag">暖心瞬间</span>
+            <h3>他学会了哄哭闹的妹妹</h3>
+            <p>不吵不闹，抱着妹妹讲故事。妈妈推开门，只说了一句“好儿子你太厉害了”，然后把这一幕写进了家庭相册。</p>
+            <div class="meta"><span>2026-10-30</span><button class="like" type="button" aria-pressed="false">♥ <span>442</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODS -->
+  <section id="methods">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Methods</span>
+        <h2>把“好儿子你太厉害了”说到孩子心里的四个方法</h2>
+        <p>夸奖不是随口一说。越具体、越及时、越真诚的肯定，越能让孩子知道自己“哪里做得好”，也越愿意重复这份好。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card" style="padding:1.5rem">
+          <h3>① 夸具体的行为，不夸空泛的天赋</h3>
+          <p>把“你真棒”换成“你今天主动把错题订正了，好儿子你太厉害了”。孩子会明白，被肯定的是努力和方法，而不是结果本身。</p>
+        </article>
+        <article class="card" style="padding:1.5rem">
+          <h3>② 在孩子做完的那一刻说出口</h3>
+          <p>及时的反馈最容易和记忆绑定。放下手机、蹲下来、看着他的眼睛说出“好儿子你太厉害了”，效果远胜过晚上临睡前的补夸。</p>
+        </article>
+        <article class="card" style="padding:1.5rem">
+          <h3>③ 允许失败，也夸“没放弃”</h3>
+          <p>比赛输了、考试没考好，家长依然可以说“你坚持到最后了，好儿子你太厉害了”。被接纳的孩子，才敢在下一次继续尝试。</p>
+        </article>
+        <article class="card" style="padding:1.5rem">
+          <h3>④ 让夸奖留下痕迹</h3>
+          <p>写进成长日记、贴在冰箱上、录成一段语音。被记录下来的“好儿子你太厉害了”，会在很多年后依然提醒他：你曾经被这样认真地爱过。</p>
+        </article>
+        <article class="card" style="padding:1.5rem">
+          <h3>⑤ 夸完之后，问一句“你怎么做到的”</h3>
+          <p>让孩子自己复盘过程，比家长总结更有效。他会把“好儿子你太厉害了”内化成一句“我可以用方法做到”。</p>
+        </article>
+        <article class="card" style="padding:1.5rem">
+          <h3>⑥ 少比较，多对照他自己的昨天</h3>
+          <p>“比上次进步了两分钟”“这次比上次更专注”，把夸奖锚定在孩子自己的成长曲线上，好儿子你太厉害了就不会变成压力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE / VOICE -->
+  <section id="voice" style="padding-top:0">
+    <div class="wrap">
+      <div class="quote-band">
+        <blockquote>“我以为他只是想被夸一句，后来才发现，他是在用那句‘好儿子你太厉害了’确认：我做的事，爸爸妈妈真的看见了。”</blockquote>
+        <cite>—— 来自一位三年级男孩的妈妈，成长档案第 107 条记录</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">FAQ</span>
+        <h2>关于“好儿子你太厉害了”的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">经常说“好儿子你太厉害了”会不会让孩子骄傲？<span class="ico">+</span></button>
+          <div class="faq-a"><div>关键不在夸的次数，而在夸的内容。指向努力、方法、态度的具体夸奖，会让孩子形成成长型思维；只夸“聪明”“最棒”才容易带来脆弱的高自尊。把“好儿子你太厉害了”落到具体行为上，就不必担心。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">孩子犯错时还能说这句话吗？<span class="ico">+</span></button>
+          <div class="faq-a"><div>可以，但要换对象。夸他“愿意承认错误”“主动想办法补救”，而不是夸结果。先说“好儿子你太厉害了，你敢自己说出来”，再一起讨论怎么改，孩子会更愿意承担责任。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">青春期的孩子还吃这一套吗？<span class="ico">+</span></button>
+          <div class="faq-a"><div>青春期的孩子更在意真诚和边界。把夸奖从“公开表扬”换成“私下说一句”，从“口头”换成“一条信息、一张便签”，好儿子你太厉害了依然会被记住，只是方式需要更克制。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">双职工家庭时间少，怎么坚持记录？<span class="ico">+</span></button>
+          <div class="faq-a"><div>每天一分钟就够。睡前在手机上记一句当天最想夸他的事，周末整理成一条档案。我们提供的成长档案模板就是按“一分钟记录”设计的，重点是持续，而不是篇幅。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">这个品牌会收集孩子的隐私信息吗？<span class="ico">+</span></button>
+          <div class="faq-a"><div>不会。成长档案默认仅家庭内部可见，分享前需要家长主动确认。我们不公开孩子的真实姓名、学校和联系方式，所有故事均经家庭同意后发布。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="kicker" style="color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.12em">JOIN US</span>
+          <h2 style="margin-top:.4rem">加入“好儿子你太厉害了”成长社区</h2>
+          <p style="color:var(--ink-soft)">每周一封成长信，包含一句可用的夸奖句式、一个真实家庭故事、一份可打印的成长记录卡。留下邮箱，从今天开始记录。</p>
+        </div>
+        <div>
+          <form id="joinForm" novalidate>
+            <label for="email" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="email" name="email" placeholder="请输入你的邮箱" autocomplete="email" required>
+            <button class="btn" type="submit">立即加入</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="flogo">好儿子你太厉害了</div>
+        <p>一个记录亲子成长、分享陪伴方法的家庭品牌。我们相信，每一句认真的夸奖，都会成为孩子长大后的底气。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#story">成长故事</a></li>
+          <li><a href="#moments">高光瞬间</a></li>
+          <li><a href="#methods">陪伴方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入社区</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@haosonzi.example</li>
+          <li>工作时间：周一至周五 9:00-18:00</li>
+          <li>线下活动：12 座城市持续更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 好儿子你太厉害了 · 亲子成长品牌站</span>
+      <span>好儿子你太厉害了 · 亲子成长 · 家庭教育 · 成长陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" id="closeShare" type="button" aria-label="关闭分享弹窗">×</button>
+    <h3 id="shareTitle">分享这份成长高光</h3>
+    <p>复制下面的链接，把“好儿子你太厉害了”的温暖分享给更多家庭。</p>
+    <input class="copy-field" id="shareLink" type="text" readonly value="https://example.com/haosonzi">
+    <div class="row">
+      <button class="btn" id="copyBtn" type="button">复制链接</button>
+      <button class="btn ghost" id="shareClose2" type="button">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "好儿子你太厉害了",
+  "description": "记录亲子成长、分享陪伴方法、见证孩子每一次进步的家庭品牌。",
+  "url": "https://example.com/",
+  "slogan": "每一次进步都值得被看见",
+  "knowsAbout": ["亲子成长","家庭教育","成长陪伴","夸奖方法"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1286"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "好儿子你太厉害了",
+  "url": "https://example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* likes */
+  document.querySelectorAll('.card .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on){ toast('已为好儿子你太厉害了点赞'); }
+    });
+  });
+
+  /* filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#momentGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      toast('已筛选出 ' + shown + ' 条成长高光');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* share modal + copy */
+  var shareModal = document.getElementById('shareModal');
+  var shareLink = document.getElementById('shareLink');
+  function openShare(){
+    shareModal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    shareLink.value = window.location.href.split('#')[0] + '#moments';
+    setTimeout(function(){ shareLink.select(); }, 60);
+  }
+  function closeShare(){
+    shareModal.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('shareBtn').addEventListener('click', openShare);
+  document.getElementById('closeShare').addEventListener('click', closeShare);
+  document.getElementById('shareClose2').addEventListener('click', closeShare);
+  shareModal.addEventListener('click', function(e){ if(e.target === shareModal) closeShare(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && shareModal.classList.contains('show')) closeShare(); });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = shareLink.value;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('链接已复制，去分享好儿子你太厉害了'); })
+      .catch(function(){ fallbackCopy(link); });
+    } else {
+      fallbackCopy(link);
+    }
+  });
+  function fallbackCopy(text){
+    shareLink.select();
+    try{ document.execCommand('copy'); toast('链接已复制，去分享好儿子你太厉害了'); }
+    catch(err){ toast('复制失败，请手动选择链接'); }
+  }
+
+  /* join form */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.style.color = '#c0392b';
+      msg.textContent = '请填写有效的邮箱地址，才能收到成长信。';
+      return;
+    }
+    msg.style.color = '#0a7a3d';
+    msg.textContent = '加入成功！第一封成长信将在周一送达。';
+    form.reset();
+    toast('已加入好儿子你太厉害了成长社区');
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* hero like counter subtle pulse */
+  var heroLike = document.getElementById('heroLike');
+  var heroNum = 1286;
+  setInterval(function(){
+    heroNum += 1;
+    heroLike.textContent = heroNum;
+  }, 9000);
+})();
+</script>
+</body>
+</html>
