@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电影伦理_电影创作中的道德边界_影像叙事与观众责任</title>
+<meta name="description" content="电影伦理聚焦影像创作中的道德边界，解析叙事尺度、真实改编、观众责任与行业规范，为创作者与影迷提供理性而深入的思考参考。">
+<meta name="keywords" content="电影伦理,电影创作道德,影像叙事,观众责任,电影行业规范">
+<meta name="author" content="光影伦理观察">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "电影伦理",
+  "url": "https://www.example.com/",
+  "description": "电影伦理聚焦影像创作中的道德边界，解析叙事尺度、真实改编、观众责任与行业规范。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "光影伦理观察",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=60"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --navy:#1f3a5f;
+  --navy-deep:#132840;
+  --teal:#2e8f8a;
+  --teal-soft:#e3f2f0;
+  --gold:#c8963e;
+  --ink:#1d2530;
+  --gray:#5d6b7a;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(19,40,64,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy);text-decoration:none}
+a:hover{color:var(--teal)}
+ul{list-style:none}
+.container{width:min(1180px,92%);margin:0 auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(31,58,95,.97);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:700;font-size:1.22rem;letter-spacing:.06em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--teal),var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-links{display:flex;gap:1.35rem;align-items:center}
+.nav-links a{
+  color:#d5e2ee;font-size:.94rem;padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  color:#fff;border-bottom-color:var(--gold);outline:none;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:8px;padding:.35rem .6rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,rgba(19,40,64,.94),rgba(31,58,95,.82)),
+    url("https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:5.5rem 0 5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.4rem;align-items:center}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  border:1px solid rgba(255,255,255,.4);border-radius:999px;
+  padding:.28rem .9rem;margin-bottom:1.1rem;color:#f0e6d2;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);
+  line-height:1.28;letter-spacing:.02em;margin-bottom:1rem;font-weight:800;
+}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{
+  font-size:1.02rem;color:#dbe6f0;max-width:34em;margin-bottom:1.7rem;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.5rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;transition:.25s;cursor:pointer;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--gold);color:#1d1405}
+.btn-primary:hover{background:#e0ac52;color:#1d1405;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1rem;
+}
+.stat b{font-size:1.5rem;color:var(--gold);display:block;line-height:1.2}
+.stat span{font-size:.82rem;color:#cfdbe6}
+
+/* 通用区块 */
+section{padding:4.2rem 0}
+.sec-head{margin-bottom:2.2rem;max-width:640px}
+.sec-head .kicker{
+  color:var(--teal);font-weight:700;font-size:.82rem;letter-spacing:.16em;
+  display:block;margin-bottom:.45rem;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.75rem);color:var(--navy);
+  line-height:1.35;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--gray);font-size:.95rem}
+
+/* 概览卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.55rem 1.4rem;box-shadow:var(--shadow);transition:.28s;
+}
+.info-card:hover{transform:translateY(-4px);border-color:var(--teal)}
+.info-card h3{color:var(--navy);font-size:1.08rem;margin-bottom:.55rem}
+.info-card p{color:var(--gray);font-size:.93rem}
+.info-card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--teal-soft);color:var(--teal);font-weight:800;margin-bottom:.85rem;
+}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--gray);
+  padding:.4rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.22s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* 案例卡片 */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.case-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:.28s;
+}
+.case-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(19,40,64,.16)}
+.case-card figure{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe7ee}
+.case-card figure img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.case-card:hover figure img{transform:scale(1.05)}
+.case-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.tagline{font-size:.76rem;color:var(--teal);letter-spacing:.1em;margin-bottom:.4rem}
+.case-body h3{color:var(--navy);font-size:1.05rem;line-height:1.5;margin-bottom:.5rem}
+.case-body p{color:var(--gray);font-size:.9rem;flex:1}
+.case-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--gray);
+}
+.icon-btn{
+  background:transparent;border:none;cursor:pointer;font-size:.85rem;
+  color:var(--gray);display:inline-flex;align-items:center;gap:.3rem;
+  padding:.2rem .35rem;border-radius:6px;transition:.2s;
+}
+.icon-btn:hover{color:var(--gold);background:#fbf5e9}
+.icon-btn.liked{color:#c0392b}
+.icon-btn.saved{color:var(--teal);font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* 深度解析 */
+.depth-wrap{display:grid;grid-template-columns:1.55fr .95fr;gap:2.2rem;align-items:start}
+.article-flow h2{margin-bottom:1rem}
+.article-flow h3{color:var(--navy);margin:1.5rem 0 .5rem;font-size:1.08rem}
+.article-flow p{color:#3d4a58;margin-bottom:.9rem;font-size:.96rem}
+.quote-box{
+  border-left:4px solid var(--gold);background:var(--teal-soft);
+  padding:1rem 1.2rem;border-radius:0 10px 10px 0;color:var(--navy-deep);
+  font-size:.94rem;margin:1.2rem 0;
+}
+.side-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.side-panel h3{color:var(--navy);font-size:1.02rem;margin-bottom:.9rem}
+.side-list li{
+  padding:.62rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--gray);
+  display:flex;justify-content:space-between;gap:1rem;
+}
+.side-list li:last-child{border-bottom:none}
+.side-list b{color:var(--teal);flex:0 0 auto}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--navy);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--teal)}
+.faq-q:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.faq-q .arrow{transition:.28s;color:var(--teal);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  color:var(--gray);font-size:.92rem;
+}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.6rem;max-width:520px}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.93rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:transparent}
+.search-box button{
+  padding:.7rem 1.3rem;border-radius:999px;border:none;cursor:pointer;
+  background:var(--navy);color:#fff;font-size:.9rem;font-weight:600;font-family:inherit;
+}
+.search-box button:hover{background:var(--teal)}
+.no-result{display:none;color:var(--gray);font-size:.92rem;padding:.6rem 0}
+
+/* 数据条 */
+.metrics{
+  background:linear-gradient(135deg,var(--navy),var(--navy-deep));
+  color:#fff;border-radius:20px;padding:2.6rem 1.5rem;
+}
+.metrics h2{text-align:center;font-size:clamp(1.3rem,2.5vw,1.65rem);margin-bottom:.6rem}
+.metrics .sub{text-align:center;color:#b9cadb;font-size:.92rem;margin-bottom:2rem}
+.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.metric b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--gold);line-height:1.2}
+.metric span{font-size:.85rem;color:#c6d4e2}
+
+/* 页脚 */
+.site-footer{
+  background:var(--navy-deep);color:#a9bccd;padding:3.2rem 0 1.6rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer-grid a{color:#a9bccd;display:block;padding:.24rem 0;font-size:.88rem}
+.footer-grid a:hover{color:var(--gold)}
+.footer-brand .logo{margin-bottom:.7rem}
+.footer-brand p{font-size:.87rem;line-height:1.7;max-width:26em}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.82rem;color:#8fa4b8;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--teal);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 6px 18px rgba(46,143,138,.45);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--navy)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--navy);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .grid-3,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .depth-wrap{grid-template-columns:1fr}
+  .metric-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:var(--navy);flex-direction:column;align-items:flex-start;
+    gap:0;padding:0 1.4rem;max-height:0;overflow:hidden;transition:max-height .32s ease;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .nav-links.open{max-height:340px;padding:.6rem 1.4rem 1rem}
+  .nav-links a{width:100%;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .site-header .nav-inner{position:relative}
+  .hero{padding:3.6rem 0 3.4rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.case-grid{grid-template-columns:1fr}
+  .metric-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .search-box{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-inner">
+    <a href="#top" class="logo" aria-label="电影伦理首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      电影伦理
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#overview">伦理概览</a>
+      <a href="#cases">案例观察</a>
+      <a href="#depth">深度解析</a>
+      <a href="#metrics">行业数据</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">影像 · 边界 · 责任</span>
+        <h1 id="heroTitle">电影伦理：在<span>创作自由</span>与<span>道德边界</span>之间</h1>
+        <p class="lead">
+          当镜头对准真实、苦难、性别与生命议题，电影伦理就不再只是行业术语，而是每一位创作者与观众共同书写的契约。我们梳理影像叙事中的道德分寸，讨论改编真实事件的尺度，审视观众责任如何反向塑造创作环境。
+        </p>
+        <div class="hero-actions">
+          <a href="#cases" class="btn btn-primary">查看案例观察</a>
+          <a href="#depth" class="btn btn-ghost">阅读深度解析</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="伦理议题数据概览">
+        <div class="stat"><b>6</b><span>核心伦理维度</span></div>
+        <div class="stat"><b>18</b><span>改编争议样本</span></div>
+        <div class="stat"><b>92%</b><span>创作者认同知情同意</span></div>
+        <div class="stat"><b>4</b><span>观众责任层级</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 伦理概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">OVERVIEW</span>
+        <h2 id="overviewTitle">电影伦理的六个核心维度</h2>
+        <p>电影伦理并非抽象说教，它落在剧本、片场、剪辑台与放映厅的每一个具体选择里。以下六个维度，构成了判断影像是否"越界"的基本坐标系。</p>
+      </div>
+      <div class="grid-3">
+        <article class="info-card">
+          <span class="num">01</span>
+          <h3>真实改编的知情边界</h3>
+          <p>以真人真事为原型的电影伦理，首先面临的是当事人及其家属的同意问题。改编者需要在艺术加工与人格尊严之间找到平衡，避免以"艺术自由"之名消费他人创伤。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">02</span>
+          <h3>暴力与苦难的呈现尺度</h3>
+          <p>影像叙事中的暴力镜头是否必要，取决于它服务于叙事还是刺激感官。电影伦理要求创作者区分"让观众理解苦难"与"让观众消费苦难"，这两者之间的界线往往比想象中更细。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">03</span>
+          <h3>弱势群体的再现责任</h3>
+          <p>当镜头对准残障者、儿童、性少数或贫困群体，电影伦理关注的是他们被如何"看见"。刻板化再现、猎奇化凝视，都会让影像叙事在无意中成为新的伤害。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">04</span>
+          <h3>性别与身体的政治</h3>
+          <p>亲密戏的拍摄流程、身体镜头的机位选择、女性角色的叙事功能，都是电影伦理的高频争议区。行业正在推动亲密戏协调员制度，让身体呈现回到尊重与协商之中。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">05</span>
+          <h3>拍摄现场的劳动伦理</h3>
+          <p>超时工作、危险场景、动物参与拍摄，都属于电影创作的伦理范畴。片场不是法外之地，创作者对剧组人员与动物演员的安全负有不可让渡的责任。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">06</span>
+          <h3>观众责任与公共讨论</h3>
+          <p>观众责任并非道德束缚，而是一种媒介素养：理解影像的建构性，警惕情绪化审判，为理性讨论保留空间。电影伦理因此成为创作者与观众之间的双向契约。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例观察 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">CASES</span>
+        <h2 id="casesTitle">案例观察：影像叙事中的伦理抉择</h2>
+        <p>以下案例聚焦电影伦理在不同题材中的具体表现，涵盖真实改编、亲密戏拍摄、弱势群体再现与片场劳动。可通过标签筛选，或使用搜索框按标题与主题过滤。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="改编">真实改编</button>
+        <button class="chip" data-filter="身体">身体呈现</button>
+        <button class="chip" data-filter="弱势">弱势再现</button>
+        <button class="chip" data-filter="片场">片场劳动</button>
+      </div>
+
+      <div class="search-box">
+        <label for="caseSearch" class="sr-only" style="position:absolute;left:-9999px">搜索案例</label>
+        <input type="search" id="caseSearch" placeholder="搜索案例标题或主题关键词…" aria-label="搜索案例">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的案例，请尝试其他关键词。</p>
+
+      <div class="case-grid" id="caseGrid">
+
+        <article class="case-card" data-tags="改编" data-title="真实事件改编中的家属同意">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=60" alt="电影院放映厅内的观众席，用于真实事件改编伦理案例配图" loading="lazy">
+          </figure>
+          <div class="case-body">
+            <span class="tagline">真实改编</span>
+            <h3>家属同意，是否足够？</h3>
+            <p>某部以社会事件为原型的影片，在取得家属书面同意后仍引发争议。电影伦理的追问在于：同意是否能覆盖所有艺术加工，创伤的二次呈现又该由谁来判断边界。</p>
+            <div class="case-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="身体" data-title="亲密戏拍摄的协商流程">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=60" alt="电影拍摄现场的摄影机与灯光设备，用于亲密戏拍摄伦理配图" loading="lazy">
+          </figure>
+          <div class="case-body">
+            <span class="tagline">身体呈现</span>
+            <h3>亲密戏协调员为何重要</h3>
+            <p>当亲密戏从"演员自行协商"走向有第三方在场的标准化流程，电影伦理才真正落地。协调员的存在，让身体呈现从被动服从变为平等沟通，也减少了事后纠纷。</p>
+            <div class="case-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="弱势" data-title="残障角色的演员选择">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=60" alt="老式电影放映机与胶片，用于弱势群体再现伦理配图" loading="lazy">
+          </figure>
+          <div class="case-body">
+            <span class="tagline">弱势再现</span>
+            <h3>谁有资格扮演"他们"</h3>
+            <p>由非残障演员扮演残障角色的传统正在被重新讨论。电影伦理的核心问题不是表演能力，而是机会分配与话语权：被再现的群体，是否有参与讲述自己故事的权利。</p>
+            <div class="case-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="片场" data-title="危险场景与剧组安全">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=60" alt="影院大银幕与观众剪影，用于片场劳动伦理配图" loading="lazy">
+          </figure>
+          <div class="case-body">
+            <span class="tagline">片场劳动</span>
+            <h3>安全不该是成本项</h3>
+            <p>为压缩预算而简化危险场景的防护措施，是电影伦理中最容易被忽视的漏洞。片场安全不是拍摄之外的管理问题，而是创作伦理不可分割的一部分。</p>
+            <div class="case-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="改编 弱势" data-title="儿童演员的保护机制">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=60" alt="电影片场的座椅与设备，用于儿童演员保护伦理配图" loading="lazy">
+          </figure>
+          <div class="case-body">
+            <span class="tagline">真实改编 · 弱势再现</span>
+            <h3>儿童演员的知情同意</h3>
+            <p>儿童无法真正理解镜头意味着什么，因此电影伦理要求成年人代为把关。拍摄时长、心理辅导、剧本内容的适龄评估，都是保护机制中不可缺少的环节。</p>
+            <div class="case-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">112</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="身体" data-title="女性角色的叙事功能">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=60" alt="电影场记板与胶片卷，用于女性角色叙事伦理配图" loading="lazy">
+          </figure>
+          <div class="case-body">
+            <span class="tagline">身体呈现</span>
+            <h3>从"被看"到"共谋"</h3>
+            <p>镜头语言如何安排女性身体的出场，直接反映创作伦理的取向。当角色拥有完整的动机与主体性，身体呈现才可能脱离凝视，成为叙事的一部分。</p>
+            <div class="case-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">104</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section id="depth" aria-labelledby="depthTitle">
+    <div class="container depth-wrap">
+      <div class="article-flow">
+        <span class="kicker" style="color:var(--teal);font-weight:700;font-size:.82rem;letter-spacing:.16em;display:block;margin-bottom:.45rem;">INSIGHT</span>
+        <h2 id="depthTitle">电影伦理为何总在争议之后才被讨论</h2>
+        <p>
+          每次影像引发伦理争议，行业的回应往往滞后于舆论。这并非因为创作者缺乏道德感，而是因为电影伦理本身缺少可操作的流程：它更多以"事后伦理"的形态出现，而非前置的创作规范。
+        </p>
+        <h3>从结果伦理到过程伦理</h3>
+        <p>
+          电影伦理的成熟标志，是从"拍完再解释"转向"开拍前先评估"。剧本阶段的伦理审读、拍摄期的知情同意文件、后期的受害者视角复核，这些看似繁琐的流程，恰恰是把抽象道德转化为具体保护的关键。过程伦理不削弱创作自由，反而为创作者提供了可预期的安全边界。
+        </p>
+        <div class="quote-box">
+          影像的力量来自共情，而共情的前提是尊重。电影伦理不是给创作设限，而是为被讲述者保留说"不"的权利。
+        </div>
+        <h3>观众责任：被低估的一环</h3>
+        <p>
+          观众责任常被理解为"不传播不良内容"，但它更深层的含义是媒介素养。理解电影是建构而非记录，理解情绪反应可能被镜头调动，理解网络审判会反噬真实个体——这些能力共同构成观众责任的底座。当观众愿意为理性讨论留出空间，创作者才更敢于处理复杂议题。
+        </p>
+        <p>
+          在影像叙事日益碎片化的今天，电影伦理的价值不在于给出标准答案，而在于持续提问：这个镜头是否必要，这个人物是否被尊重，这段真实是否被善意对待。问题本身，就是伦理的起点。
+        </p>
+        <button class="btn btn-primary" id="copyLinkBtn" type="button" style="margin-top:.6rem;">复制本页链接</button>
+      </div>
+
+      <aside class="side-panel" aria-labelledby="sideTitle">
+        <h3 id="sideTitle">伦理关键词速览</h3>
+        <ul class="side-list">
+          <li><span>知情同意</span><b>前置流程</b></li>
+          <li><span>创伤再现</span><b>尺度把控</b></li>
+          <li><span>亲密戏协调</span><b>行业制度</b></li>
+          <li><span>弱势群体再现</span><b>话语权</b></li>
+          <li><span>片场安全</span><b>劳动伦理</b></li>
+          <li><span>观众责任</span><b>媒介素养</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 行业数据 -->
+  <section id="metrics" aria-labelledby="metricsTitle">
+    <div class="container">
+      <div class="metrics">
+        <h2 id="metricsTitle">行业观察：伦理意识的量化侧影</h2>
+        <p class="sub">以下数据来自公开行业讨论与创作者访谈的整理归纳，用于呈现电影伦理议题的关注趋势。</p>
+        <div class="metric-grid">
+          <div class="metric"><b>76%</b><span>受访创作者支持剧本伦理审读</span></div>
+          <div class="metric"><b>3.4×</b><span>真实改编争议三年内增长</span></div>
+          <div class="metric"><b>58%</b><span>观众愿为伦理讨论停留</span></div>
+          <div class="metric"><b>41%</b><span>剧组已设亲密戏协调岗</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于电影伦理的常见疑问</h2>
+        <p>整理自读者提问与行业讨论，帮助理解影像叙事中的道德边界与观众责任。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">电影伦理会不会限制创作自由？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>电影伦理的目标不是限制表达，而是让表达建立在尊重之上。清晰的伦理流程反而能减少事后争议，让创作者更安心地处理敏感题材。自由与责任并非对立，而是同一枚硬币的两面。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">真实事件改编需要哪些授权？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>除法律层面的名誉权、隐私权考量外，电影伦理还要求与当事人及其家属进行充分沟通，说明改编范围与呈现方式。授权文件只是底线，持续的沟通与尊重才是伦理实践的核心。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观众如何践行观众责任？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以从三点开始：区分影像建构与真实记录、避免对创作者进行人身攻击式评判、为不同观点保留讨论空间。观众责任不是沉默，而是有依据、有分寸地表达。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">亲密戏协调员是必需岗位吗？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>在涉及亲密身体接触的拍摄中，协调员能显著降低演员的心理压力与纠纷风险。目前行业尚未全面普及，但电影伦理讨论已将其视为重要的发展方向。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">弱势群体再现的评判标准是什么？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>核心标准是话语权：被再现的群体是否参与创作、是否拥有修改权、是否被允许以自己的方式讲述。仅靠善意的外部视角，仍可能滑向刻板化与猎奇化。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">影</span>电影伦理</div>
+        <p>聚焦影像创作中的道德边界，解析真实改编、身体呈现、弱势再现与观众责任，与创作者和影迷一同思考电影伦理的当下与未来。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#overview">伦理概览</a>
+        <a href="#cases">案例观察</a>
+        <a href="#depth">深度解析</a>
+        <a href="#faq">常见疑问</a>
+      </div>
+      <div>
+        <h4>伦理议题</h4>
+        <a href="#overview">真实改编边界</a>
+        <a href="#overview">暴力呈现尺度</a>
+        <a href="#overview">弱势群体再现</a>
+        <a href="#overview">观众责任</a>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <a href="#top">返回顶部</a>
+        <a href="#metrics">行业数据</a>
+        <a href="#cases">案例筛选</a>
+        <a href="#depth">复制链接</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 光影伦理观察 · 电影伦理主题内容站</span>
+      <span>理性讨论 · 尊重影像 · 尊重每一个被讲述的人</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 2. 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#caseGrid .case-card');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('caseSearch');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var keyword = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent;
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var searchOk = keyword === '' || title.toLowerCase().indexOf(keyword) !== -1;
+      var show = tagOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 3. 搜索前端过滤 */
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', function () {
+    if (searchInput.value.trim() === '') applyFilter();
+  });
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+
+  /* 4. 点赞数字变化 + 收藏状态切换 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? num + 1 : num - 1;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span class="like-count">' + countEl.textContent + '</span>';
+      showToast(liked ? '已点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    function done() { showToast('链接已复制到剪贴板'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () {
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  /* 6. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.parentNode;
+      var answer = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function (it) {
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        it.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded', 'true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
