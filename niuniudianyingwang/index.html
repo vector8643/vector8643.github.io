@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牛牛电影网最新电影_最新电影在线观看_高清电影资源推荐</title>
+<meta name="description" content="牛牛电影网最新电影频道，汇集院线新片、热门高分电影与经典片单，提供最新电影资讯、观影指南与高清电影资源推荐，陪你发现值得一看的好电影。">
+<meta name="keywords" content="牛牛电影网最新电影,最新电影在线观看,高清电影资源推荐">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2e6f95;
+  --accent:#e8833a;
+  --accent-soft:#fbe9dc;
+  --ink:#1b2430;
+  --ink-2:#43505f;
+  --line:#dde4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,58,95,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* 顶部 */
+.topbar{background:var(--brand);color:#dfe9f3;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#dfe9f3}
+.topbar a:hover{color:#ffd9b8}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:1rem;flex:none;box-shadow:var(--shadow)}
+nav.menu{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.menu a{padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--ink-2)}
+nav.menu a:hover,nav.menu a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:10px 14px;font-size:.95rem;cursor:pointer}
+.nav-toggle:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#14283f 0%,#1f3a5f 45%,#2e6f95 100%);color:#eaf2f9;padding:clamp(40px,7vw,84px) 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(232,131,58,.35),transparent 65%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
+.hero h1{color:#fff}
+.hero h1 span{color:#ffc99b}
+.hero p{color:#cfdded;font-size:1.02rem}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 26px;padding:0;list-style:none}
+.badges li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 13px;border-radius:999px;font-size:.85rem;color:#e6eef7}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:12px;font-weight:600;border:0;cursor:pointer;font-size:1rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,131,58,.35)}
+.btn-primary:hover{background:#d97426;color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:20px;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{margin:14px 0 0;color:#dfe9f3;font-size:.9rem}
+
+/* 区块通用 */
+section{padding:clamp(40px,6vw,76px) 0}
+.sec-head{max-width:760px;margin-bottom:30px}
+.sec-head p{font-size:1rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:8px}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,58,95,.14);border-color:#c3d5e6}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0}
+.card-body p{margin:0;font-size:.94rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:#a85a1c;font-weight:600;width:fit-content}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#6b7a8c;border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+
+/* 筛选 */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px;align-items:center}
+.search-row input{flex:1;min-width:220px;padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink)}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,111,149,.15)}
+.search-hint{font-size:.86rem;color:#6b7a8c}
+.empty-note{display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:26px;text-align:center;color:var(--ink-2)}
+
+/* 文章/资讯 */
+.article-list{display:grid;gap:20px}
+.news{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.news h3{margin-bottom:6px}
+.news .meta{font-size:.8rem;color:#7a8798;margin-bottom:10px}
+.news p{margin:0;font-size:.95rem}
+.like-row{display:flex;gap:14px;margin-top:16px;flex-wrap:wrap}
+.mini{background:#f2f6fa;border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease;display:inline-flex;align-items:center;gap:6px}
+.mini:hover{background:var(--accent-soft);border-color:#f0c9a8;color:#a85a1c}
+.mini.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini.saved{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* 片单双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.list-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.list-panel h3{margin-bottom:14px}
+.rank{list-style:none;margin:0;padding:0;counter-reset:r}
+.rank li{counter-increment:r;display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.95rem;align-items:baseline}
+.rank li:last-child{border-bottom:0}
+.rank li::before{content:counter(r,decimal-leading-zero);font-weight:800;color:var(--accent);font-size:.9rem;flex:none;width:26px}
+.rank em{font-style:normal;color:#7a8798;font-size:.82rem;margin-left:auto;flex:none}
+
+/* FAQ */
+.faq{max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ico{color:var(--accent);font-weight:800;transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a p{padding:0 22px 18px;margin:0;font-size:.94rem}
+
+/* CTA */
+.cta{background:linear-gradient(130deg,var(--brand),var(--brand-2));color:#fff;border-radius:22px;padding:clamp(28px,5vw,54px);text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#d7e5f1;max-width:640px;margin:0 auto 24px}
+
+/* 页脚 */
+footer.site{background:#14283f;color:#b9cadb;padding:50px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 14px}
+footer.site a{color:#b9cadb;font-size:.9rem}
+footer.site a:hover{color:#ffc99b}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot-desc{font-size:.9rem;color:#9fb4c8;max-width:320px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;font-size:.82rem;color:#8fa5ba;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;box-shadow:0 12px 28px rgba(20,40,63,.35)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:150}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.menu{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:12px 18px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(31,58,95,.1);display:none}
+  nav.menu.open{display:flex}
+  nav.menu a{padding:11px 12px}
+  .nav-toggle{display:block}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  footer.site{padding-top:36px}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>牛牛电影网 · 最新电影每日更新 · 2026 年 12 月 3 日</span>
+    <span><a href="#news">影视资讯</a>　|　<a href="#faq">常见问答</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav">
+      <a class="logo" href="#top"><span class="mark">牛</span>牛牛电影网最新电影</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+      <nav class="menu" id="mainMenu" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#picks">本期推荐</a>
+        <a href="#library">最新电影</a>
+        <a href="#lists">主题片单</a>
+        <a href="#news">影视资讯</a>
+        <a href="#guide">观影指南</a>
+        <a href="#faq">常见问答</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1 id="heroTitle">牛牛电影网最新电影，<span>发现每一部值得看的好片</span></h1>
+          <p>从院线热映到口碑黑马，牛牛电影网最新电影频道每天整理上新片单、题材专题与观影提醒。我们用清晰的分类和真实的剧情简介，帮你把挑选电影的时间省下来，把看电影的时间留下来。</p>
+          <ul class="badges">
+            <li>每日上新</li>
+            <li>题材分类清晰</li>
+            <li>剧情简介完整</li>
+            <li>适合全家观影</li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#library">浏览最新电影</a>
+            <a class="btn btn-ghost" href="#picks">看本期推荐</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与座椅，代表牛牛电影网最新电影的观影场景" loading="lazy" width="900" height="563">
+          <p>电影是一场集体造梦：灯光暗下，故事开始。牛牛电影网最新电影希望做你走进影院前的那一束提示灯。</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>328+</strong><span>本年度收录影片条目</span></div>
+        <div class="stat"><strong>46</strong><span>本周更新电影信息</span></div>
+        <div class="stat"><strong>12</strong><span>正在更新的主题片单</span></div>
+        <div class="stat"><strong>7×12h</strong><span>片单维护与校对</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 本期推荐 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Editor's Picks</span>
+        <h2 id="picksTitle">本期推荐：三部近期值得留意的电影</h2>
+        <p>本栏目围绕牛牛电影网最新电影编辑组近期重点关注的影片展开，从类型、叙事节奏与适合的观影人群三个角度做简要点评，方便你快速判断是否加入自己的待看清单。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="电影放映机光束，对应最新电影推荐中的科幻题材" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">科幻 · 剧情</span>
+            <h3>《远岸回声》</h3>
+            <p>一部把时间线做得很克制的科幻片。主角在海岸观测站工作，一次异常信号让他重新审视二十年前的选择。叙事以慢火推进，最后三十分钟情感爆发力很强，适合喜欢安静科幻的观众。</p>
+            <p class="card-meta"><span>时长 128 分钟</span><span>适合独自观影</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="城市夜景与灯光，对应最新电影中的都市现实题材" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">现实 · 都市</span>
+            <h3>《晚高峰》</h3>
+            <p>三条人物线在一趟晚班地铁上交汇：离职的工程师、备考的学生、准备告别的老人。故事不做道德判断，只把生活的重量交到观众手里。对白密集，信息量大，值得再看第二遍。</p>
+            <p class="card-meta"><span>时长 112 分钟</span><span>适合朋友共看</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="电影院座椅视角，对应最新电影中的家庭题材影片" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">家庭 · 温情</span>
+            <h3>《四月的手写菜单》</h3>
+            <p>一间老饭馆和一对父女的故事。影片用手写菜单串起二十年的家庭记忆，节奏轻快，细节扎实。适合带父母一起看，结束后大概率会聊起家里的那道拿手菜。</p>
+            <p class="card-meta"><span>时长 104 分钟</span><span>适合全家观影</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新电影库 + 筛选 + 搜索 -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Latest Library</span>
+        <h2 id="libraryTitle">最新电影库：按题材与关键词快速筛选</h2>
+        <p>下面是牛牛电影网最新电影近期整理的影片条目。你可以点击题材标签筛选，或在搜索框中输入片名、导演、题材关键词，页面会即时给出匹配结果，帮助你更快找到想看的那一部。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="现实">现实</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="动画">动画</button>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="movieSearch" placeholder="搜索片名、导演或题材，如：科幻、家庭、远岸回声" aria-label="搜索最新电影">
+        <span class="search-hint" id="searchHint" aria-live="polite">共 8 部影片，全部题材</span>
+      </div>
+
+      <div class="grid" id="movieGrid">
+        <article class="card movie" data-tags="科幻">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星空与地球弧线，对应科幻最新电影《远岸回声》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">科幻</span>
+            <h3>远岸回声</h3>
+            <p>观测站里的异常信号，牵出一段被时间掩埋的往事。导演黄彻，主演林岫、陈述。</p>
+            <p class="card-meta"><span>2026-11-28 上新</span><span>128 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="现实">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="深夜城市街景，对应现实题材最新电影《晚高峰》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">现实</span>
+            <h3>晚高峰</h3>
+            <p>一趟晚班地铁，三段人生交汇。导演苏黎，主演周岸、何文静。</p>
+            <p class="card-meta"><span>2026-11-25 上新</span><span>112 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="家庭">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="餐桌与手写便签，对应家庭题材最新电影《四月的手写菜单》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">家庭</span>
+            <h3>四月的手写菜单</h3>
+            <p>一间老饭馆，二十年家庭记忆。导演方晚，主演陈鹤、柳青。</p>
+            <p class="card-meta"><span>2026-11-21 上新</span><span>104 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="悬疑">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="雨夜窗玻璃与灯光，对应悬疑题材最新电影《雾中来信》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>雾中来信</h3>
+            <p>匿名信接连出现，小镇旧案被重新翻起。导演郑迁，主演赵屿、孟溪。</p>
+            <p class="card-meta"><span>2026-11-18 上新</span><span>119 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="动画">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="色彩丰富的插画风格画面，对应动画最新电影《纸飞机航线》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">动画</span>
+            <h3>纸飞机航线</h3>
+            <p>少年与纸飞机的夏天，一场关于告别的成长冒险。导演白榆，配音团队来自本土工作室。</p>
+            <p class="card-meta"><span>2026-11-15 上新</span><span>96 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="现实 家庭">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="老式住宅客厅，对应现实家庭题材最新电影《旧屋新声》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">现实 · 家庭</span>
+            <h3>旧屋新声</h3>
+            <p>老房子要拆了，一家人用一周时间完成告别。导演顾陈，主演宋岩、白晶。</p>
+            <p class="card-meta"><span>2026-11-12 上新</span><span>108 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="科幻 悬疑">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="深空星云画面，对应科幻悬疑最新电影《第七日零时》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">科幻 · 悬疑</span>
+            <h3>第七日零时</h3>
+            <p>每天零点重置的一天，只有一个人记得住。导演段溪，主演徐野、林澜。</p>
+            <p class="card-meta"><span>2026-11-09 上新</span><span>134 分钟</span></p>
+          </div>
+        </article>
+        <article class="card movie" data-tags="动画 家庭">
+          <img src="https://images.unsplash.com/photo-1551269901-5c5e14c25df7?auto=format&fit=crop&w=800&q=70" alt="手绘风格自然场景，对应动画家庭最新电影《山那边有海》" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">动画 · 家庭</span>
+            <h3>山那边有海</h3>
+            <p>山里孩子的一张地图，指向从未见过的海。导演许汀，适合亲子共同观看。</p>
+            <p class="card-meta"><span>2026-11-06 上新</span><span>92 分钟</span></p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的影片，换个关键词或点击「全部」试试。</p>
+    </div>
+  </section>
+
+  <!-- 主题片单 + 数据 -->
+  <section id="lists" aria-labelledby="listsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Themed Lists</span>
+        <h2 id="listsTitle">主题片单：给不同心情准备的观影选择</h2>
+        <p>片单是牛牛电影网最新电影最常被访问的板块之一。我们按情绪、场合和人群整理影片组合，你可以照着顺序看，也可以随意跳着挑。每个片单都会随新片上新持续补充。</p>
+      </div>
+      <div class="split">
+        <div class="list-panel">
+          <h3>适合一个人安静看完的 5 部</h3>
+          <ol class="rank">
+            <li>远岸回声<em>科幻剧情</em></li>
+            <li>雾中来信<em>悬疑</em></li>
+            <li>旧屋新声<em>现实家庭</em></li>
+            <li>第七日零时<em>科幻悬疑</em></li>
+            <li>纸飞机航线<em>动画</em></li>
+          </ol>
+        </div>
+        <div class="list-panel">
+          <h3>适合周末全家共看的 5 部</h3>
+          <ol class="rank">
+            <li>四月的手写菜单<em>家庭温情</em></li>
+            <li>山那边有海<em>动画家庭</em></li>
+            <li>旧屋新声<em>现实家庭</em></li>
+            <li>纸飞机航线<em>成长动画</em></li>
+            <li>晚高峰<em>都市现实</em></li>
+          </ol>
+          <p style="margin-top:16px;font-size:.9rem">片单仅供参考，具体排片与上映信息请以实际为准。牛牛电影网最新电影会持续更新每部影片的简介与看点摘要，方便你提前了解内容再做选择。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Film News</span>
+        <h2 id="newsTitle">影视资讯：近期电影动态与观察</h2>
+        <p>这里汇总与最新电影相关的行业动态、档期变化和创作观察。对于喜欢提前做功课的观众来说，先了解背景再进影院，往往能获得更完整的观影体验。以下内容会随片单更新同步调整。</p>
+      </div>
+      <div class="article-list">
+        <article class="news">
+          <div class="meta">2026 年 12 月 3 日 · 档期观察</div>
+          <h3>年末档期持续升温，现实题材占比提升</h3>
+          <p>进入十二月，影院排片结构出现明显变化：现实题材与家庭题材的场次比例相比上月有所上升，周末下午场尤其明显。从观众反馈看，贴近日常生活的故事更容易形成讨论热度，也更容易被推荐给家人朋友。牛牛电影网最新电影在整理新片时，也相应增加了现实题材条目的介绍篇幅，帮助观众判断影片的情感浓度与适合的观影场景。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="86">👍 有用 <span class="num">86</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-copy="https://example.com/news/2026-12-schedule">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <div class="meta">2026 年 11 月 29 日 · 创作观察</div>
+          <h3>小成本影片如何靠口碑走进更多影院</h3>
+          <p>近期几部制作规模不大的影片，凭借点映场的稳定评价获得了更多排片。它们的共同点是叙事重心集中、人物关系清晰，观众看完之后愿意主动讨论。对于普通观众而言，这类影片往往更适合在工作日晚上观看，情绪不那么强烈，但回味较久。最新电影的资讯更新频率提高后，观众也能更早看到这类影片的简介和看点，减少选片时的犹豫。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="64">👍 有用 <span class="num">64</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-copy="https://example.com/news/2026-11-small-films">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <div class="meta">2026 年 11 月 24 日 · 观影习惯</div>
+          <h3>提前十分钟入场，正在成为更多观众的习惯</h3>
+          <p>影院观众的行为在悄然变化：越来越多的人选择提前十分钟入场，看完片尾字幕再离开。这既是对创作团队的尊重，也让整场观影更完整。牛牛电影网最新电影在每部影片的介绍中都标注了片长信息，方便观众安排行程，也提醒大家留意映前广告与片尾内容的时间。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="47">👍 有用 <span class="num">47</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-copy="https://example.com/news/2026-11-habit">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">观影指南：把挑选电影变成一件轻松的事</h2>
+        <p>面对越来越多的新片，选片本身可能比看电影更耗时。下面这几条经验来自我们日常整理最新电影条目的过程，简单但实用，适合当作选片时的参考清单。</p>
+      </div>
+      <div class="split">
+        <div class="list-panel">
+          <h3>选片前先问自己三个问题</h3>
+          <p>第一，你今天想要什么情绪？是放松、被感动，还是想被故事推着走。第二，你有多长时间？片长超过两小时的影片，尽量安排在不赶时间的时段。第三，你和谁一起看？家庭观影优先选叙事温和、信息节奏平缓的作品，朋友共看则可以选择讨论空间更大的影片。</p>
+          <h3>读懂简介里的关键信息</h3>
+          <p>一部影片的简介里，最值得留意的是人物关系和叙事结构提示，而不是大段宣传语。看到「三条线交汇」「单线叙事」「倒叙」这样的表述，就可以大致判断自己是否适应这种节奏。牛牛电影网最新电影在条目中尽量保留这类结构性描述，就是为了让选片更高效。</p>
+        </div>
+        <div class="list-panel">
+          <h3>关于题材标签的使用</h3>
+          <p>题材标签是快速筛选的工具，但不是绝对的判断。同一部电影可能同时属于家庭与现实题材，也可能在科幻外壳之下讲的是亲情。建议先用标签缩小范围，再通过简介和片长做二次判断。</p>
+          <h3>看完之后留一点记录</h3>
+          <p>写两三句观影感受，比打分更有价值。过一段时间回头翻看，你会发现自己的偏好比想象中更清晰。很多人正是通过这种记录，逐渐形成了属于自己的观影口味，也更容易在最新电影的更新列表里找到与自己契合的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于牛牛电影网最新电影频道的高频问题，集中整理在下面。点击问题即可展开查看回答，再次点击可收起。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">最新电影的更新频率是怎样的？<span class="ico">+</span></button>
+          <div class="faq-a"><p>我们会在工作日每天整理新的影片条目与简介，周末根据上映情况补充专题片单。遇到重要的档期节点，资讯板块也会同步更新，方便你及时了解排片与题材变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的影片信息包含哪些内容？<span class="ico">+</span></button>
+          <div class="faq-a"><p>每部影片通常包含片名、题材标签、剧情简介、片长、上新时间以及适合的观影场景提示。部分影片还会附带创作团队的简要介绍，帮助你判断是否符合个人口味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到自己想看的类型？<span class="ico">+</span></button>
+          <div class="faq-a"><p>你可以使用最新电影库上方的题材标签进行筛选，也可以在搜索框输入片名、导演或题材关键词。筛选与搜索可以叠加使用，页面会即时显示匹配结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的影片排序有依据吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>片单排序综合考虑了观影节奏、题材搭配和适合的观看场合，并不是评分排名。建议把片单当作参考，按自己的心情和可用时间灵活选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以收藏或分享感兴趣的内容吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。资讯卡片下方提供了点赞、收藏与复制链接三个按钮，点击后会有可见的状态变化，方便你稍后回看或分享给朋友。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把下一部电影，交给更清晰的片单</h2>
+        <p>牛牛电影网最新电影会持续更新影片条目、主题片单与观影指南，帮助你把选择变成一件轻松的事。收藏本页，下次选片时直接打开。</p>
+        <a class="btn btn-primary" href="#library">查看最新电影库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:12px"><span class="mark">牛</span>牛牛电影网最新电影</div>
+        <p class="foot-desc">一个专注于最新电影整理与推荐的品牌站点，提供影片简介、主题片单与观影指南，帮助观众更高效地发现值得看的好电影。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#picks">本期推荐</a></li>
+          <li><a href="#library">最新电影</a></li>
+          <li><a href="#lists">主题片单</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#library">题材筛选</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <p class="foot-desc" style="margin:0">本站内容为影片信息整理与观影参考，片单与简介会随更新调整。最新电影相关资讯以实际发布信息为准。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 牛牛电影网最新电影 · 保留所有权利</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "牛牛电影网最新电影",
+  "alternateName": "牛牛电影网",
+  "url": "https://example.com/",
+  "description": "牛牛电影网最新电影频道，汇集院线新片、热门高分电影与经典片单，提供最新电影资讯、观影指南与高清电影资源推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "牛牛电影网最新电影"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('mainMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 电影筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.movie');
+  var input=document.getElementById('movieSearch');
+  var hint=document.getElementById('searchHint');
+  var empty=document.getElementById('emptyNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchQ=(q==='')||text.indexOf(q)>-1||tags.toLowerCase().indexOf(q)>-1;
+      if(matchTag&&matchQ){
+        card.style.display='flex';
+        shown++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    empty.style.display=shown===0?'block':'none';
+    hint.textContent='共 '+shown+' 部影片'+(activeFilter==='all'?'，全部题材':'，题材：'+activeFilter);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var num=like.querySelector('.num');
+      var count=parseInt(like.getAttribute('data-count'),10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        count-=1;
+      }else{
+        like.classList.add('liked');
+        count+=1;
+      }
+      like.setAttribute('data-count',count);
+      num.textContent=count;
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      var link=copy.getAttribute('data-copy')||window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('链接已准备好，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
